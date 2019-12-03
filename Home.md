@@ -1,0 +1,2 @@
+# Project Description
+This project aims to discover how the flow of information from the president's Twitter account impacts securities markets. Specifically, I will be investigating whether there is a correlation between tweets from the president of the United States and market volatility. I have imported all his tweets into a MongoDB database and am running a correlation analysis with the VIX market volatility index.
